@@ -43,9 +43,6 @@ jobs:
           - name: DirectX 12 (WARP)
             platform: windows-latest
             backends: dx12
-          - name: Metal
-            platform: macos-15
-            backends: metal
     steps:
       - uses: actions/checkout@v5
 

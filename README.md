@@ -124,8 +124,8 @@ npm run tauri build
 
 *(For quick development testing without creating a release bundle, you can also run `npm start` instead of `npm run tauri build`.)*
 
-#### Option 2 — Ready-Made CI Test Builds (Windows, macOS, Linux)
-Pre-built packages for **Linux** (`.AppImage`, `.deb`), **Windows** (`.exe`, `.msi`), and **macOS** (`.dmg` for Apple Silicon) are automatically compiled from the `main` branch:
+#### Option 2 — Ready-Made CI Test Builds (Windows, Linux)
+Pre-built packages for **Linux** (`.AppImage`, `.deb`) and **Windows** (`.exe`, `.msi`) are automatically compiled from the `main` branch (macOS users can build from source via Option 1):
 1. Open the **[Build Multi-OS (Private Test)](https://github.com/Binogulus/RapidRAW-map-view/actions/workflows/build-test-artifacts.yml?query=branch%3Amain)** workflow on GitHub Actions (requires being signed into a GitHub account to download artifacts).
 2. Click the latest successful run on `main` and scroll down to the **Artifacts** section at the bottom of the page.
 

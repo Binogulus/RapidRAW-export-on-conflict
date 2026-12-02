@@ -30,11 +30,6 @@ jobs:
               src-tauri/target/release/bundle/**/*.exe
               src-tauri/target/release/bundle/**/*.msi
               src-tauri/target/release/bundle/portable/*.zip
-          - name: 'macOS (Apple Silicon DMG)'
-            os: 'macos-latest'
-            artifact-name: 'RapidRAW-macOS-AppleSilicon'
-            artifact-path: |
-              src-tauri/target/release/bundle/**/*.dmg
 
     steps:
       - name: Checkout repository
