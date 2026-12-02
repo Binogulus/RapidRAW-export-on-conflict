@@ -5,7 +5,7 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 use serde::Serialize;
 use serde_json::Value;
-use tauri::{AppHandle, Manager, State};
+use tauri::{AppHandle, State};
 
 use crate::decode::formats::VIDEO_PROJECT_EXTENSION;
 use crate::library::file_ops::write_file_atomic;
@@ -204,11 +204,7 @@ pub struct RecentProject {
 }
 
 fn projects_dir(app_handle: &AppHandle) -> Result<PathBuf, String> {
-    Ok(app_handle
-        .path()
-        .app_data_dir()
-        .map_err(|e| e.to_string())?
-        .join("video_projects"))
+    Ok(crate::portable_paths::app_data_dir(app_handle)?.join("video_projects"))
 }
 
 fn read_project(path: &Path) -> Result<Value, String> {
